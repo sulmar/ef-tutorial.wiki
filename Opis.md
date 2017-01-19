@@ -90,7 +90,7 @@ Przykładowy connection string do bazy danych LocalDb
 
 ## Inicjalizacja bazy danych
 
- - **CreateDatabaseIfNotExists**
+- **CreateDatabaseIfNotExists**
 Domyślny inicjalizator. Jak nazwa wskazuje tworzy nową bazę danych jeśli nie istnieje we wskazanym miejscu w konfiguracji. Jeśli zmieni się model klas i uruchomimy aplikację wówczas będzie wygenerowany wyjątek.
 
 - **DropCreateDatabaseIfModelChanges**
@@ -134,6 +134,24 @@ public class MyDBInitializer :  CreateDatabaseIfNotExists<MusicStoreContext>
 - Pobranie danych
 - Modyfikacja danych
 - Usunięcie danych
+
+
+## Stany encji
+
+- **Detached** 
+Odłączona
+
+- **Added**
+Dodana
+
+- **Changed**
+Zmodyfikowana
+
+- **Deleted**
+Usunięta
+
+- **Unchaged**
+Niezmieniona
 
 
 ## Monitoring
