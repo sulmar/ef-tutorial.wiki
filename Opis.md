@@ -153,6 +153,16 @@ Usunięta
 - **Unchaged**
 Niezmieniona
 
+Sprawdzenie stanu encji
+```csharp 
+Console.WriteLine(context.Entry(customer).State)
+```
+
+Pobranie encji z **Entity State Manager**
+
+```csharp 
+var entities = context.ChangeTracker.Entries();
+```
 
 ## Monitoring
 
