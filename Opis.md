@@ -79,6 +79,14 @@ Zasada działania
  4. Szuka bazy danych Local Db. Zależnie od wersji adres wygląda następująco (localdb)\projectsV13
  5. Szuka bazy danych LocalDb o adresie (localdb)\mssqllocaldb
 
+Przykładowy connection string do bazy danych LocalDb
+```
+<connectionStrings>
+    <add name="MyConnection" 
+         connectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=HelpDeskDb;Integrated Security=True;Connect Timeout=30;Encrypt=False;TrustServerCertificate=True;ApplicationIntent=ReadWrite;MultiSubnetFailover=False"
+     providerName="System.Data.SqlClient" />    
+  </connectionStrings>
+```
 
 ## Inicjalizacja bazy danych
 
