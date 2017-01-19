@@ -70,9 +70,14 @@ public class MusicStoreContext : DbContext
 
 ## Inicjalizacja bazy danych
 
--	CreateDatabaseIfNotExists – domyślny inicjalizator. Jak nazwa wskazuje tworzy nową bazę danych jeśli nie istnieje we wskazanym miejscu w konfiguracji. Jeśli zmieni się model klas i uruchomimy aplikację wówczas będzie wygenerowany wyjątek.
--	DropCreateDatabaseIfModelChanges – jeśli zmieni się model klas inicjalizator usuwa istniejącą bazę i utworzy nową. Zatem nie musisz się martwić o zarządzanie strukturami bazy danych gdy twój model klas ulegnie zmianie, ale utracisz dane.
--	DropCreateDatabaseAlways – inicjalizator usuwa istniejącą bazę danych za każdym razem gdy uruchomisz aplikację, niezależnie od tego czy się zmienił model klas. To może być pomocne jeśli chcesz mieć świeżą bazę danych za każdym razem gdy uruchomiasz aplikację, na przykład podczas programowania.
+ - **CreateDatabaseIfNotExists**
+Domyślny inicjalizator. Jak nazwa wskazuje tworzy nową bazę danych jeśli nie istnieje we wskazanym miejscu w konfiguracji. Jeśli zmieni się model klas i uruchomimy aplikację wówczas będzie wygenerowany wyjątek.
+
+- **DropCreateDatabaseIfModelChanges**
+Jeśli zmieni się model klas inicjalizator usuwa istniejącą bazę i utworzy nową. Zatem nie musisz się martwić o zarządzanie strukturami bazy danych gdy twój model klas ulegnie zmianie, ale utracisz dane.
+
+- **DropCreateDatabaseAlways**
+inicjalizator usuwa istniejącą bazę danych za każdym razem gdy uruchomisz aplikację, niezależnie od tego czy się zmienił model klas. To może być pomocne jeśli chcesz mieć świeżą bazę danych za każdym razem gdy uruchomiasz aplikację, na przykład podczas programowania.
 
 
 ``` csharp
