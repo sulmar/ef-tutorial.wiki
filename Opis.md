@@ -68,6 +68,18 @@ public class MusicStoreContext : DbContext
    }
 ```
 
+## Połączenie do bazy danych
+Entity Framework znajduje połączenie w oparciu o plik konfiguracyjny app.config lub web.config zależnie od typu aplikacji.
+Wpis powinien znajdować się w kolekcji connectionstrings.
+
+Zasada działania
+ 1. Szuka wpisu o nazwie podanej w konstruktorze DbContext. Jeśli nie znajdzie przechodzi do kolejnego kroku.
+ 2. Szuka wpisu o nazwie klasy kontekstu.
+ 3. Szuka instancji SQL Express
+ 4. Szuka bazy danych Local Db. Zależnie od wersji adres wygląda następująco (localdb)\projectsV13
+ 5. Szuka bazy danych LocalDb o adresie (localdb)\mssqllocaldb
+
+
 ## Inicjalizacja bazy danych
 
  - **CreateDatabaseIfNotExists**
