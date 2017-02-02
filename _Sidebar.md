@@ -16,3 +16,6 @@
 * [TPT (Table Per Type)](TPT)
 * [TPC (Table Per Concret Type)](TPT)
 
+## Transakcje
+* [Bazy danych](NativeTransactions)
+* [Rozproszone](DistributedTransactions)
