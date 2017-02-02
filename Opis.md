@@ -766,6 +766,13 @@ private static void TransactionScopeTest()
 
 wskazówka: dodaj referencję do System.Transactions
 
+uwaga: w przypadku wykorzystania transakcji w metodzie asynchronicznej otrzymamy błąd.
+Dlatego należy dodać parametr w konstruktorze:
+
+``` csharp
+var transactionScope = new TransactionScope(TransactionScopeAsyncFlowOption.Enabled))
+```
+
 
 ## Konkurencyjność
 
