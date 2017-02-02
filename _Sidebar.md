@@ -1,4 +1,4 @@
 ## [Home](ef-tutorial/wiki)
 
-* [Getting started](Tutorial)
-* [Examples](Examples)
+* [Rozpoczęcie](Tutorial)
+* [Przykłady](Examples)
