@@ -3,13 +3,14 @@
 * [Rozpoczęcie](Tutorial)
 * [Przykłady](Examples)
 
+## Konwencje
+* [Standardowe](StandardConventions)
+* [Własne](CustomConventions)
+
 ## Konfiguracja
 * [Data Annotations](DataAnnotations)
 * [Fluent Api](FluentApi)
 
-## Konwencje
-* [Standardowe](StandardConventions)
-* [Własne](CustomConventions)
 
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
