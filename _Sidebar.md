@@ -19,6 +19,9 @@
 ## Migracje
 * [Migracje](Migrations)
 
+## Śledzenie zmian
+* (Śledzenie zmian)(Tracking)
+
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
 * [TPT (Table Per Type)](TPT)
