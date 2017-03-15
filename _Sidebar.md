@@ -20,7 +20,7 @@
 * [Migracje](Migrations)
 
 ## Śledzenie zmian
-* (Śledzenie zmian)(Tracking)
+* [Śledzenie zmian](Tracking)
 
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
