@@ -30,3 +30,7 @@
 ## Transakcje
 * [Bazy danych](NativeTransactions)
 * [Rozproszone](DistributedTransactions)
+
+## Konkurencyjność
+* [Token](token)
+* [Timestamp](Timestamp)
