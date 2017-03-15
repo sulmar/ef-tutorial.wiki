@@ -1,6 +1,6 @@
 ## Code First
-- Generowanie  bazy danych na podstawie klas
-- Generowanie modelu na podstawie istniejącej bazy danych
+- Na podstawie klas generowana jest baza danych
+- Obsługuje klasy POCO (Plain Old CLR Objects)
 
 ## Opis
 
