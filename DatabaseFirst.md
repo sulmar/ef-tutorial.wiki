@@ -1,2 +1,2 @@
 ## Opis
-- na podstawie diagramu generowana jest baza danych oraz klasy modelu
+- na podstawie istniejącej bazy danych generowane są klasy
