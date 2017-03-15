@@ -2,6 +2,12 @@
 
 * [Rozpoczęcie](Tutorial)
 
+
+## Podejścia
+* [Database First](DatabaseFirst)
+* [Model First](ModelFirst)
+* [Code First](CodeFirst)
+
 ## Konwencje
 * [Standardowe](StandardConventions)
 * [Własne](CustomConventions)
