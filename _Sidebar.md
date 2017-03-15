@@ -32,5 +32,5 @@
 * [Rozproszone](DistributedTransactions)
 
 ## Konkurencyjność
-* [Token](token)
+* [Token](ConcurrencyToken)
 * [Timestamp](Timestamp)
