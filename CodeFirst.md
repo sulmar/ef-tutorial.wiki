@@ -6,7 +6,7 @@
 
 ### Utworzenie  modelu
 
-``` csharp
+~~~ csharp
 public class Artist : Base
     {
         public int ArtistId { get; set; }
@@ -35,7 +35,7 @@ public class Album : Base
        public AlbumType AlbumType { get; set; }
 
    }
-```
+~~~
 
 ### Utworzenie kontekstu
 
