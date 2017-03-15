@@ -1,15 +1,6 @@
 ## FluentAPI
 
-Ustawienie schematu bazy danych
-
-``` csharp
-
-protected override void OnModelCreating(DbModelBuilder modelBuilder)
-{
-    modelBuilder.HasDefaultSchema("sales");
-}
-
-```
+Dostosowanie kolumn
 
 ``` csharp
 protected override void OnModelCreating(DbModelBuilder modelBuilder)
@@ -67,3 +58,15 @@ class ArtistConfiguration : EntityTypeConfiguration<Artist>
         }
     }
 ```
+
+Ustawienie schematu bazy danych
+
+``` csharp
+
+protected override void OnModelCreating(DbModelBuilder modelBuilder)
+{
+    modelBuilder.HasDefaultSchema("sales");
+}
+
+```
+
