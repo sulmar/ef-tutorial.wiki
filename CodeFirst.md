@@ -1,8 +1,9 @@
-## Code First
+## Opis
 - Na podstawie klas generowana jest baza danych
 - Obsługuje klasy POCO (Plain Old CLR Objects)
 
-## Opis
+
+## Przewodnik
 
 ### Utworzenie  modelu
 
