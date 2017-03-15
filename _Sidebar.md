@@ -10,6 +10,8 @@
 * [Data Annotations](DataAnnotations)
 * [Fluent Api](FluentApi)
 
+## Migracje
+* [Migrations](Migrations)
 
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
