@@ -11,7 +11,7 @@
 * [Fluent Api](FluentApi)
 
 ## Migracje
-* [Migrations](Migrations)
+* [Migracje](Migrations)
 
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
