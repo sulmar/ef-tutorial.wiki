@@ -92,6 +92,8 @@ public partial class AddCascadeOnDeleteToFolder : DbMigration
 
 ### Inicjalizacja danych
 
+Migrations/Configuration.c
+
 ``` csharp
 protected override void Seed(Altkom.Music.DAL.MusicStoreContext context)
        {
