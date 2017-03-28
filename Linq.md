@@ -1,0 +1,10 @@
+- Select
+- Where
+- OrderBy
+- GroupBy
+- ToList
+- First, FirstOrDefault
+- Single, SingleOrDefault
+- Count, Sum, Average
+- Union, Except
+- Any, All
