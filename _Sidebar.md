@@ -21,6 +21,7 @@
 
 ## Śledzenie zmian
 * [Śledzenie zmian](Tracking)
+* [Zmiana stanu](ChangeEntityState)
 
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
