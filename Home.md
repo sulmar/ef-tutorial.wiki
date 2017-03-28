@@ -1,1 +1,3 @@
-Niniejszy przewodniku po Entity Framework powstał na bazie moich doświadczeń oraz prowadzonych szkoleń.
+# Entity Framework 
+
+Entity Framework to narzędzie klasy ORM (Object-Relational Mapping) czyli umożliwia mapowanie obiektów na relacyjną bazę danych. 
