@@ -27,6 +27,7 @@
 ## SQL
 * [Zapytania SQL](SQL)
 * [Procedury składowane](StoredProcedures)
+* [Mapowanie](StoredProceduresMapping)
 
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
