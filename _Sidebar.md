@@ -18,7 +18,7 @@
 
 ## Zapytania
 * [CRUD](CRUD)
-* [Linq](Linq]
+* [Linq](Linq)
 
 ## Migracje
 * [Migracje](Migrations)
