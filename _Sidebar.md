@@ -27,6 +27,10 @@
 ## Śledzenie SQL
 * [Śledzenie](SqlTracking)
 
+## Ładowanie danych
+* [Eagerly Loading](EagerlyLoading)
+* [Lazy Loading](LazyLoading)
+
 ## SQL
 * [Zapytania SQL](SQL)
 * [Procedury składowane](StoredProcedures)
