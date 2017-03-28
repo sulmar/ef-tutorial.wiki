@@ -52,3 +52,7 @@
 ## Spatial Types
 * [Geography](Geography)
 * [Geometry](Geometry)
+
+## Optymalizacja
+* [Wyłączenie śledzenia](DisableAutoDetectChanges)
+* [Widoki](Views)
