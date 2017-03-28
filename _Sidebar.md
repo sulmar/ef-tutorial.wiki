@@ -62,3 +62,7 @@
 * [Wyłączenie śledzenia](DisableAutoDetectChanges)
 * [Widoki](Views)
 * [Cache](Cache)
+
+
+## Linki
+* [Narzędzia](Tools)
