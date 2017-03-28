@@ -1,4 +1,4 @@
-### Ładowanie leniwe (Lazy Loading)
+## Ładowanie leniwe (Lazy Loading)
 
 Należy włączyć w konfiguracji Lazy Loading i tworzenie proxy
 
@@ -26,7 +26,7 @@ public class Artist : Base
    }
 ```
 
-Wyłączenie Lazy Loading
+### Wyłączenie Lazy Loading
 
 ``` csharp
 public MusicStoreContext()
