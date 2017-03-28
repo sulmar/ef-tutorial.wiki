@@ -25,7 +25,8 @@
 
 
 ## SQL
-* [SQL](SQL)
+* [Zapytania SQL](SQL)
+* [Procedury składowane](StoredProcedures)
 
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
