@@ -1,1 +1,1 @@
-Witaj w przewodniku po Entity Framework
+Niniejszy przewodniku po Entity Framework powstał na bazie moich doświadczeń oraz prowadzonych szkoleń.
