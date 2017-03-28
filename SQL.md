@@ -26,3 +26,5 @@ using (var context = new VidiaContext())
            }
 
 ```
+
+Porada: treść zapytań SQL przenieś do zasobów (resources) aplikacji
