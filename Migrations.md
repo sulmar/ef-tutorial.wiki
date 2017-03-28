@@ -88,3 +88,20 @@ public partial class AddCascadeOnDeleteToFolder : DbMigration
        }
    }
 ```
+
+
+### Inicjalizacja danych
+
+``` csharp
+protected override void Seed(Altkom.Music.DAL.MusicStoreContext context)
+       {
+           
+               context.Artists.AddOrUpdate(
+                 p => p.LastName,
+                 new Artist { LastName = "Prince" },
+                 new Artist { LastName = "Jackson" }
+                 
+               );
+           
+       }
+```
