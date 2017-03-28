@@ -1,0 +1,4 @@
+- Dodanie danych
+- Pobranie danych
+- Modyfikacja danych
+- Usunięcie danych
