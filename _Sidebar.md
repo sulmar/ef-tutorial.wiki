@@ -41,3 +41,7 @@
 ## Konkurencyjność
 * [Token](ConcurrencyToken)
 * [Timestamp](Timestamp)
+
+## Spatial Types
+* [Geography](Geography)
+* [Geometry](Geometry)
