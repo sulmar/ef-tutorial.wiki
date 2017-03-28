@@ -56,3 +56,4 @@
 ## Optymalizacja
 * [Wyłączenie śledzenia](DisableAutoDetectChanges)
 * [Widoki](Views)
+* [Cache](Cache)
