@@ -16,6 +16,10 @@
 * [Data Annotations](DataAnnotations)
 * [Fluent Api](FluentApi)
 
+## Zapytania
+* [CRUD](CRUD)
+* [Linq](Linq]
+
 ## Migracje
 * [Migracje](Migrations)
 
