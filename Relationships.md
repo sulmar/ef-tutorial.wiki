@@ -1,0 +1,1 @@
+na podst. https://msdn.microsoft.com/en-us/data/jj591620
