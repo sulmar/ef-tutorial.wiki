@@ -23,6 +23,10 @@
 * [Śledzenie zmian](Tracking)
 * [Zmiana stanu](ChangeEntityState)
 
+
+## SQL
+* [SQL](SQL)
+
 ## Dziedziczenie
 * [TPH (Table Per Hierarchy)](TPH)
 * [TPT (Table Per Type)](TPT)
