@@ -24,6 +24,8 @@
 * [Śledzenie zmian](Tracking)
 * [Zmiana stanu](ChangeEntityState)
 
+## Śledzenie SQL
+* [Śledzenie](SqlTracking)
 
 ## SQL
 * [Zapytania SQL](SQL)
