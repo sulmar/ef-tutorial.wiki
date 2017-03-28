@@ -41,3 +41,12 @@ Przykładowy connection string do bazy danych LocalDb
  3. Szuka instancji SQL Express
  4. Szuka bazy danych LocalDb. Zależnie od wersji adres wygląda następująco (localdb)\projectsV13
  5. Szuka bazy danych LocalDb o adresie (localdb)\mssqllocaldb
+
+## Wyświetlenie informacji o połączeniu
+
+``` csharp
+public MusicStoreContext()
+{
+    Console.WriteLine(this.Database.Connection.ConnectionString);
+}
+```
