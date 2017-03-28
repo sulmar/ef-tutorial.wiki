@@ -54,6 +54,7 @@
 * [Geometry](Geometry)
 
 ## Optymalizacja
+* [Operacje asynchroniczne](Async)
 * [Wyłączenie śledzenia](DisableAutoDetectChanges)
 * [Widoki](Views)
 * [Cache](Cache)
