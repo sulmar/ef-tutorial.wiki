@@ -39,7 +39,7 @@ Pobieranie stanu obiektu
 
 ```
 
-Przykładowe wykorzystanie - zapisywanie daty utworzenia i modyfikacji encji
+### Przykładowe wykorzystanie - zapisywanie daty utworzenia i modyfikacji encji
 
 ``` csharp
 
