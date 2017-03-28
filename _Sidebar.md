@@ -63,6 +63,8 @@
 * [Widoki](Views)
 * [Cache](Cache)
 
+# Metadane
+* [Metadane](Metadata)
 
 ## Linki
 * [Narzędzia](Tools)
