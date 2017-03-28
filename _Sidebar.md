@@ -20,6 +20,7 @@
 * [Migracje](Migrations)
 
 ## Śledzenie zmian
+* [Stany encji](EntityState)
 * [Śledzenie zmian](Tracking)
 * [Zmiana stanu](ChangeEntityState)
 
