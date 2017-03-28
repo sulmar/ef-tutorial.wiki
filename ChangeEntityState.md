@@ -38,6 +38,9 @@ private static void GraphDiffTest()
 
 ```
 
+http://blog.brentmckendrick.com/introducing-graphdiff-for-entity-framework-code-first-allowing-automated-updates-of-a-graph-of-detached-entities/
+
+
 ## EF Core
 W EF Core to zostało zmienione.
 - główna encja (root) jest zawsze w żądanym stanie (added dla DbSet.Add i uchanged dla DbSet.Attach)
