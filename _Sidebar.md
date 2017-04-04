@@ -22,7 +22,8 @@
 * [Linq](Linq)
 
 ## Migracje
-* [Migracje](Migrations)
+* [Ręczne](Migrations)
+* [Z kodu](CodeMigrations)
 
 ## Śledzenie zmian
 * [Stany encji](EntityState)
