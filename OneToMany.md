@@ -1,5 +1,33 @@
 # Relacja jeden-do-wielu
 
+## Konwecja bez dodatkowych pól
+
+Model
+~~~ csharp
+ public class Department
+    {
+        public int DepartmentID { get; set; }
+        public string Name { get; set; }
+        public ICollection<Employee> Employees { get; set; }
+    }
+
+ public class Employee
+    {
+        public int EmployeeID { get; set; }
+        public string Name { get; set; }     
+        public Department Department { get; set; }
+    }
+~~~
+
+Na podstawie konwencji powstanie pole null o nazwie Department_DepartmentId 
+
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/6327b3c1-a583-4c0a-9f9a-55bdbaca3d9f/2017-04-04_1224.png)
+
+
+
+## Konwecja z dodatkowym polem
+
+
 Model
 
 ~~~ csharp
