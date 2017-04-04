@@ -1,5 +1,7 @@
+# Połączenie do bazy danych 
 
 
+## Kontekst
 
 ``` csharp
 public class MusicStoreContext : DbContext
