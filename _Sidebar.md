@@ -16,6 +16,11 @@
 * [Data Annotations](DataAnnotations)
 * [Fluent Api](FluentApi)
 
+
+## Inicjalizatory
+* [Wbudowane](Initializers)
+* Własny(CustomInitializer)
+
 ## Relacje
 * [jeden-do-wielu](OneToMany)
 * [jeden-do-jeden](OneToOne)
