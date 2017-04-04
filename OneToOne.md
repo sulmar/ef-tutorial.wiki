@@ -43,6 +43,10 @@ Konfiguracja
                 .WithOptional(p => p.Photo);
 ~~~
 
+Struktura bazy danych
+
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/97cdced6-b262-44b6-b9ed-7a58a2454786/2017-04-04_1423.png)
+
 
 Dodanie zdjęcia do bazy danych
 
