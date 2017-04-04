@@ -30,3 +30,15 @@
 ~~~
 
 
+## Użycie wbudowanego inicjalizatora 
+
+Można zmodyfikować działanie wbudowanego inicjalizatora:
+
+~~~ csharp
+
+ public class EFInitialise : DropCreateDatabaseIfModelChanges<EFContext>
+      {
+      }
+
+~~~
+
