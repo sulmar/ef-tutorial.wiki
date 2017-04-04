@@ -95,7 +95,7 @@ Jeśli chcemy usunąć wraz pracownikiem powiązane zdjęcie to możemy ustawić
 
 ~~~
 
-### Ustawienie głównej encji
+## Ustawienie głównej encji
 
 Przykład ustawienia zdjęcia jako encji nadrzędnej
 
