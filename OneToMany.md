@@ -101,3 +101,12 @@ modelBuilder.Entity<Employee>()
 Na podstawie konfiguracji powstanie pole not null o nazwie Department_DepartmentId 
 
 ![](https://content.screencast.com/users/Sulmar/folders/Jing/media/eae0ef5a-a027-4f72-b683-909f6de84d2b/2017-04-04_1237.png)
+
+
+Jeśli chcemy, aby kolumna Department_DepartmentId była null to możemy to zmienić za pomocą metody **HasOptional**.
+
+~~~ csharp
+ modelBuilder.Entity<Employee>()
+                .HasOptional(e => e.Department)
+                .WithMany(d => d.Employees);
+~~~ 
