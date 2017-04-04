@@ -63,3 +63,41 @@ Jeśli chcemy, aby kolumna DepartmentId była not null to pole musi być typu Nu
 
 ![](https://content.screencast.com/users/Sulmar/folders/Jing/media/4732b3e7-1e00-41f6-8c73-92c06acef1db/2017-04-04_1230.png)
 
+
+
+## FluentAPI
+
+
+Model
+
+~~~ csharp
+
+ public class Department
+    {
+        public int DepartmentID { get; set; }
+        public string Name { get; set; }
+        public ICollection<Employee> Employees { get; set; }
+    }
+
+ public class Employee
+    {
+        public int EmployeeID { get; set; }
+        public string Name { get; set; }
+        public Department Department { get; set; }
+    }
+
+~~~ 
+
+
+Konfiguracja:
+
+~~~ csharp
+modelBuilder.Entity<Employee>()
+                .HasRequired(e => e.Department)
+                .WithMany(d => d.Employees);
+
+~~~ 
+
+Na podstawie konfiguracji powstanie pole not null o nazwie Department_DepartmentId 
+
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/eae0ef5a-a027-4f72-b683-909f6de84d2b/2017-04-04_1237.png)
