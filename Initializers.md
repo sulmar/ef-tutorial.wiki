@@ -1,4 +1,4 @@
-# Inicjalizacja bazy danych
+# Inicjalizatory
 
 
 ### Utwórz bazę danych jeśli nie istnieje
