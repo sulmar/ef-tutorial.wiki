@@ -1,6 +1,6 @@
 # Relacja wiele-do-wielu
 
-## Konwencja
+## Domyślna konwencja
 
 Model
 
