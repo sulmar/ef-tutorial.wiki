@@ -115,6 +115,9 @@ Jeśli chcemy, aby kolumna Department_DepartmentId była null to możemy to zmie
 
 ![](https://content.screencast.com/users/Sulmar/folders/Jing/media/eae0ef5a-a027-4f72-b683-909f6de84d2b/2017-04-04_1237.png)
 
+
+## Dodanie pola z kluczem obcym
+
 Jeśli chcemy dodać pole klucza obcego to musimy w konfiguracji wskazać to pole za pomocą metody **HasForeignKey**
 
 Model
