@@ -14,6 +14,9 @@ public class MusicStoreContext : DbContext
        }
    }
 
+~~~
+
+
 
 ## Konfiguracja połączenia do bazy danych
 
