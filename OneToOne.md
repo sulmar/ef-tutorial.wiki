@@ -50,7 +50,7 @@ Dodanie zdjęcia do bazy danych
 
 var filename = @"marcin.jpg";
 
-            var bytes = File.ReadAllBytes(filename);
+            var photo = File.ReadAllBytes(filename);
 
            
             var employee = new Employee
@@ -59,7 +59,7 @@ var filename = @"marcin.jpg";
                 Photo = new EmployeePhoto
                {
                    Caption = "Zdjęcie",
-                   Photo = bytes,
+                   Photo = photo,
                },
 
            };
