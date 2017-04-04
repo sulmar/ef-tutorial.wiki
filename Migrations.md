@@ -1,14 +1,17 @@
 ## Aktualizacja bazy danych (migracje)
 
-Włączenie migracji 
+### Włączenie migracji 
 ```
 PM> Enable-Migrations
 ```
 
-Dodanie migracji
+### Utworzenie migracji
 ```
 PM> Add-Migration AddUrlToAlbum
 ```
+
+
+### Aktualizacja bazy danych
 
 Aktualizacja bazy danych
 ```
@@ -32,7 +35,7 @@ Update-Database -SourceMigration: $InitialDatabase -TargetMigration: AddUrlToAlb
 ```
 
 
-Utworzenie procedury składowanej za pomocą migracji
+### Utworzenie procedury składowanej za pomocą migracji
 
 ``` sql
 WITH    q AS
