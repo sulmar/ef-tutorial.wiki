@@ -81,5 +81,20 @@ var filename = @"marcin.jpg";
 ~~~
 
 
+## Usuwanie powiązanej encji
+
+Jeśli chcemy usunąć wraz pracownikiem powiązane zdjęcie to możemy ustawić kaskadowe usuwanie za pomocą **WillCascadeOnDelete**
+
+~~~ csharp
+
+ modelBuilder.Entity<EmployeePhoto>()
+                .HasKey(p=>p.EmployeeId)
+                .HasRequired(p => p.PhotoOf)
+                .WithOptional(p => p.Photo)
+                .WillCascadeOnDelete(true);
+
+~~~
+
+
 
 
