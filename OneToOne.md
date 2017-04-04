@@ -95,6 +95,16 @@ Jeśli chcemy usunąć wraz pracownikiem powiązane zdjęcie to możemy ustawić
 
 ~~~
 
+### Ustawienie głównej encji
+
+Przykład ustawienia zdjęcia jako encji nadrzędnej
+
+~~~ csharp
+ modelBuilder.Entity<EmployeePhoto>()
+                .HasKey(p=>p.EmployeeId)
+                .HasRequired(p => p.PhotoOf)
+                .WithRequiredPrincipal(p => p.Photo)
+                .WillCascadeOnDelete(true);
 
 
-
+~~~
