@@ -52,3 +52,11 @@ Model
 Na podstawie konwencji powstanie kolumna not null o nazwie DepartmentId 
 
 ![](https://content.screencast.com/users/Sulmar/folders/Jing/media/922b4bbd-3970-4221-8bbd-f01fa20e4038/2017-04-04_1215.png)
+
+
+Jeśli chcemy, aby kolumna DepartmentId była wymagana wówczas pole musi być typu Nullable:
+
+~~~ csharp
+ public int? DepartmentID { get;set;}
+~~~ 
+
