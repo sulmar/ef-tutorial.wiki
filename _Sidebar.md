@@ -17,9 +17,9 @@
 * [Fluent Api](FluentApi)
 
 ## Relacje
-* [1-n](OneToMany)
-* [1-1](OneToOne)
-* [n-n](ManyToMany)
+* [1-do-wielu](OneToMany)
+* [1-do-1](OneToOne)
+* [wiele-do-wiele](ManyToMany)
 
 ## Zapytania
 * [CRUD](CRUD)
