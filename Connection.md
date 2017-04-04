@@ -1,4 +1,20 @@
 
+
+
+``` csharp
+public class MusicStoreContext : DbContext
+   {
+       public DbSet<Artist> Artists { get; set; }
+       public DbSet<Album> Albums { get; set; }
+
+       public MusicStoreContext()
+           : base("MusicStoreConnection")
+       {
+
+       }
+   }
+
+
 ## Konfiguracja połączenia do bazy danych
 
 Entity Framework znajduje połączenie w oparciu o plik konfiguracyjny app.config lub web.config zależnie od typu aplikacji.
