@@ -50,3 +50,21 @@ modelBuilder.Entity<Employee>()
 
 
 ![](https://content.screencast.com/users/Sulmar/folders/Jing/media/195370a0-01ff-4b1d-bd11-d329cb5ad813/2017-04-04_1320.png)
+
+
+### Zmiana nazwy tabeli pośredniczącej
+
+~~~ csharp
+modelBuilder.Entity<Employee>()
+                .HasMany(e => e.Projects)
+                .WithMany(e => e.Employees)
+                .Map(m=>
+                {
+                    m.ToTable("EmployeesInProject");
+                    m.MapLeftKey("EmployeeId");
+                    m.MapRightKey("ProjectId");
+                });
+
+~~~
+
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/52276acd-e715-4a6b-9b61-c705436f9a44/2017-04-04_1328.png)
