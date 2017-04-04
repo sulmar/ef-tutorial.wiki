@@ -54,6 +54,38 @@ modelBuilder.Entity<Employee>()
 
 ### Zmiana nazwy tabeli pośredniczącej
 
+Konfiguracja
+
+~~~ csharp
+modelBuilder.Entity<Employee>()
+                .HasMany(e => e.Projects)
+                .WithMany(e => e.Employees)
+                .Map(m=>
+                {
+                    m.ToTable("EmployeesInProject");
+                });
+
+~~~
+
+
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/e00511e8-0461-459f-be58-ddf1973dc4ea/2017-04-04_1330.png)
+
+### Zmiana nazwy pól tabeli pośredniczącej
+
+~~~ csharp
+modelBuilder.Entity<Employee>()
+                .HasMany(e => e.Projects)
+                .WithMany(e => e.Employees)
+                .Map(m=>
+                {
+                    m.MapLeftKey("EmployeeId");
+                    m.MapRightKey("ProjectId");
+                });
+
+~~~
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/68a31fd6-8add-49ca-a3ba-4198a0ff3679/2017-04-04_1332.png)
+
+### Zmiana nazwy tabeli i pól
 ~~~ csharp
 modelBuilder.Entity<Employee>()
                 .HasMany(e => e.Projects)
@@ -64,7 +96,6 @@ modelBuilder.Entity<Employee>()
                     m.MapLeftKey("EmployeeId");
                     m.MapRightKey("ProjectId");
                 });
-
 ~~~
 
 ![](https://content.screencast.com/users/Sulmar/folders/Jing/media/52276acd-e715-4a6b-9b61-c705436f9a44/2017-04-04_1328.png)
