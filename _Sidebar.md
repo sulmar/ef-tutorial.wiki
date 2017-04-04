@@ -15,7 +15,11 @@
 ## Konfiguracja
 * [Data Annotations](DataAnnotations)
 * [Fluent Api](FluentApi)
-* [Relacje](Relationships)
+
+## Relacje
+* [1-n](OneToMany)
+* [1-1](OneToOne)
+* [n-n](ManyToMany)
 
 ## Zapytania
 * [CRUD](CRUD)
