@@ -114,3 +114,31 @@ Jeśli chcemy, aby kolumna Department_DepartmentId była null to możemy to zmie
 
 
 ![](https://content.screencast.com/users/Sulmar/folders/Jing/media/eae0ef5a-a027-4f72-b683-909f6de84d2b/2017-04-04_1237.png)
+
+Jeśli chcemy dodać pole klucza obcego to musimy w konfiguracji wskazać to pole za pomocą metody **HasForeignKey**
+
+Model
+
+~~~ csharp
+public class Employee
+    {
+        public int EmployeeID { get; set; }
+        public string Name { get; set; }
+
+        public int? DepartmentId { get; set; }
+        public Department Department { get; set; }
+    }
+~~~ 
+
+Konfiguracja
+~~~ csharp
+ modelBuilder.Entity<Employee>()
+                .HasOptional(e => e.Department)
+                .WithMany(d => d.Employees)
+                .HasForeignKey(e => e.DepartmentId);
+~~~ 
+
+
+
+
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/5d1932f1-8c00-4ec1-8c2b-0669c4b495ff/2017-04-04_1249.png)
