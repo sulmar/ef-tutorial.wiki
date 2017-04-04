@@ -110,3 +110,7 @@ Jeśli chcemy, aby kolumna Department_DepartmentId była null to możemy to zmie
                 .HasOptional(e => e.Department)
                 .WithMany(d => d.Employees);
 ~~~ 
+
+
+
+![](https://content.screencast.com/users/Sulmar/folders/Jing/media/eae0ef5a-a027-4f72-b683-909f6de84d2b/2017-04-04_1237.png)
