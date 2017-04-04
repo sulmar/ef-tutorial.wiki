@@ -1,7 +1,7 @@
 ## [Home](ef-tutorial/wiki)
 
-* [Rozpoczęcie](Tutorial)
-* [Inicjalizacja](Init)
+* [Instalacja](Tutorial)
+* [Połączenie](Connection)
 
 ## Podejścia
 * [Database First](DatabaseFirst)
