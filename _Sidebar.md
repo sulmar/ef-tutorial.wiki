@@ -19,7 +19,7 @@
 
 ## Inicjalizatory
 * [Wbudowane](Initializers)
-* Własny(CustomInitializer)
+* [Własny](CustomInitializer)
 
 ## Relacje
 * [jeden-do-wielu](OneToMany)
