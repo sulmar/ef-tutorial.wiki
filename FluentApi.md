@@ -74,7 +74,6 @@ class ArtistConfiguration : EntityTypeConfiguration<Artist>
                 .HasKey(p => new { p.CustomerKey, p.CompanyId });
 ~~~
 
-
 Ustawienie schematu bazy danych
 
 ``` csharp
@@ -82,6 +81,18 @@ Ustawienie schematu bazy danych
 protected override void OnModelCreating(DbModelBuilder modelBuilder)
 {
     modelBuilder.HasDefaultSchema("sales");
+}
+
+```
+
+
+Ustawienie schematu bazy danych tabeli
+
+``` csharp
+
+protected override void OnModelCreating(DbModelBuilder modelBuilder)
+{
+    modelBuilder.Entity<Customer>().ToTable("crm.Customers");
 }
 
 ```
