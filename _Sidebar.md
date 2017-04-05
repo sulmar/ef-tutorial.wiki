@@ -15,6 +15,7 @@
 ## Konfiguracja
 * [Data Annotations](DataAnnotations)
 * [Fluent Api](FluentApi)
+* [Indeksy](Indexes)
 
 
 ## Inicjalizatory
