@@ -44,7 +44,15 @@ INNER JOIN deleted ON [dbo].[Samples].name = deleted.SamplesFilename
 ~~~
 
 
-### Utworzenie procedury składowanej za pomocą migracji
+## Utworzenie procedury składowanej
+
+
+1. Utwórz w zasobach plik DeleteFolder
+
+
+2. Wprowadź treść procedury składowanej
+
+uwaga: pomijamy nagłówek, wprodzamy tylko treść pomiędzy begin i end
 
 ``` sql
 WITH    q AS
@@ -71,6 +79,7 @@ WHERE   EXISTS
         )
 ```
 
+3. Utwórz migrację
 
 ``` csharp
 public partial class AddCascadeOnDeleteToFolder : DbMigration
