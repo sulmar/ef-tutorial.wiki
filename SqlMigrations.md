@@ -65,5 +65,5 @@ public override void Down()
   DropStoredProcedure("MyStoredProcedure");
 }
 
-```
+~~~
 
