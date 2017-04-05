@@ -59,6 +59,22 @@ class ArtistConfiguration : EntityTypeConfiguration<Artist>
     }
 ```
 
+
+### Klucz podstawowy
+~~~ csharp
+            modelBuilder.Entity<Customer>()
+                .HasKey(p => p.CustomerKey);
+~~~
+
+
+### Klucz zlozony
+
+~~~ csharp
+            modelBuilder.Entity<Customer>()
+                .HasKey(p => new { p.CustomerKey, p.CompanyId });
+~~~
+
+
 Ustawienie schematu bazy danych
 
 ``` csharp
