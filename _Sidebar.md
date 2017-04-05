@@ -32,7 +32,8 @@
 * [Linq](Linq)
 
 ## Migracje
-* [Ręczne](Migrations)
+* [Polecenia](MigrationCommands)
+* [SQL](SqlMigrations)
 * [Z kodu](CodeMigrations)
 
 ## Śledzenie zmian
