@@ -32,7 +32,7 @@
 * [Linq](Linq)
 
 ## Migracje
-* [Polecenia](MigrationCommands)
+* [Polecenia](Migrations)
 * [SQL](SqlMigrations)
 * [Z kodu](CodeMigrations)
 
