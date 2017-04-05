@@ -13,7 +13,7 @@ PM> Add-Migration AddUrlToAlbum
 
 ### Aktualizacja bazy danych
 
-Aktualizacja bazy danych
+Aktualizacja bazy danych do najnowszej migracji
 ```
 Update-Database
 ```
@@ -35,20 +35,3 @@ Update-Database -SourceMigration: $InitialDatabase -TargetMigration: AddUrlToAlb
 ```
 
 
-### Inicjalizacja danych
-
-Migrations/Configuration.c
-
-``` csharp
-protected override void Seed(Altkom.Music.DAL.MusicStoreContext context)
-       {
-           
-               context.Artists.AddOrUpdate(
-                 p => p.LastName,
-                 new Artist { LastName = "Prince" },
-                 new Artist { LastName = "Jackson" }
-                 
-               );
-           
-       }
-```
