@@ -65,4 +65,4 @@ Użycie
 
 ~~~
 
-
+na podst. [How to create index in Entity Framework 6.2 with code first](http://stackoverflow.com/questions/22618237/how-to-create-index-in-entity-framework-6-2-with-code-first)
