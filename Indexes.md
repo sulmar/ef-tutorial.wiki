@@ -43,3 +43,26 @@ modelBuilder.Entity<MyEntity>()
         new IndexAnnotation(new IndexAttribute("MyIndex", 2)));
 
 ~~~ 
+
+### Zastosowanie rozszerzenia
+
+Instalacja
+~~~
+> Install-Package EntityFramework.IndexingExtensions
+~~~
+
+Użycie
+
+~~~ csharp
+ modelBuilder.Entity<Customer>()
+        .HasIndex("IX_Customers_Name",          // Provide the index name.
+            e => e.Property(x => x.LastName),   // Specify at least one column.
+            e => e.Property(x => x.FirstName))  // Multiple columns as desired.
+
+        .HasIndex("IX_Customers_EmailAddress",  // Supports fluent chaining for more indexes.
+            IndexOptions.Unique,                // Supports flags for unique and clustered.
+            e => e.Property(x => x.EmailAddress)); 
+
+~~~
+
+
