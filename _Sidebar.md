@@ -35,6 +35,7 @@
 * [Polecenia](Migrations)
 * [SQL](SqlMigrations)
 * [Z kodu](CodeMigrations)
+* [Inicjalizacja danych](Seed)
 
 ## Śledzenie zmian
 * [Stany encji](EntityState)
