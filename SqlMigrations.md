@@ -46,56 +46,24 @@ INNER JOIN deleted ON [dbo].[Samples].name = deleted.SamplesFilename
 
 ## Utworzenie procedury składowanej
 
+~~~ csharp
 
-1. Utwórz w zasobach plik DeleteFolder
+public override void Up() 
+{
+  CreateStoredProcedure(
+    "MyStoredProcedure",
+    p => new
+    {
+        id = p.Int()
+    },
+    @"SELECT some-data FROM my-table WHERE id = @id"
+  );
+}
 
+public override void Down() 
+{
+  DropStoredProcedure("MyStoredProcedure");
+}
 
-2. Wprowadź treść procedury składowanej
-
-uwaga: pomijamy nagłówek, wprodzamy tylko treść pomiędzy begin i end
-
-``` sql
-WITH    q AS
-        (
-        SELECT  FolderId
-        FROM    dbo.Folders
-        WHERE   FolderId = @FolderId
-        UNION ALL
-        SELECT  tc.FolderId
-        FROM    q
-        JOIN    dbo.Folders tc
-        ON      tc.ParentId = q.FolderId
-                
-        )
-DELETE
-FROM    dbo.Folders
-OUTPUT  DELETED.*
-WHERE   EXISTS
-        (
-        SELECT  FolderId
-        INTERSECT
-        SELECT  FolderId
-        FROM    q
-        )
-```
-
-3. Utwórz migrację
-
-``` csharp
-public partial class AddCascadeOnDeleteToFolder : DbMigration
-   {
- 
-       public override void Up()
-       {
-           this.CreateStoredProcedure("dbo.uspDeleteFolder", 
-               p => new { FolderId = p.Int() }, 
-               Properties.Resources.DeleteFolder);
-       }
-       
-       public override void Down()
-       {
-           this.DropStoredProcedure("dbo.uspDeleteFolder");
-       }
-   }
 ```
 
