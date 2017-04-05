@@ -1,4 +1,13 @@
 
+
+## Uruchomienie SQL
+
+
+~~~ csharp
+Sql("ALTER DATABASE CURRENT SET READ_COMMITTED_SNAPSHOT OFF WITH NO_WAIT", suppressTransaction: true);
+~~~
+
+
 ### Utworzenie procedury składowanej za pomocą migracji
 
 ``` sql
