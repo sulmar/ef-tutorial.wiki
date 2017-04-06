@@ -10,9 +10,9 @@ Wszystkie podklasy przechowywane są w jednej tabeli. Tabela posiada dodatkową 
 ~~~ csharp
 protected override void OnModelCreating(DbModelBuilder modelBuilder)
 {
-    modelBuilder.Entity<BillingDetail>()
-                .Map<BankAccount>(m => m.Requires("BillingDetailType").HasValue("BA"))
-                .Map<CreditCard>(m => m.Requires("BillingDetailType").HasValue("CC"));
+    modelBuilder.Entity<Vehicle>()
+                .Map<Bike>(m => m.Requires("BikeType").HasValue("B"))
+                .Map<Scooter>(m => m.Requires("BikeType").HasValue("S"));
 }
 ~~~ 
 
