@@ -32,3 +32,17 @@ private static async Task GetAlbumsAsyncTest()
        }
 
 ```
+
+
+### Connection String
+
+~~~ csharp
+
+  <add name="MyConnection"
+         providerName="System.Data.SqlClient"
+         connectionString="Data Source=SERVER/SQLSERVER;Initial Catalog=MyDb;Integrated Security=True;MultipleActiveResultSets=True;Asynchronous Processing=True"
+         />
+
+~~~
+
+http://stackoverflow.com/questions/1642705/sql-server-connection-string-asynchronous-processing-true
