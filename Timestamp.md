@@ -7,6 +7,7 @@ Dodanie właściwości do encji za pomocą atrybutu
 ~~~ csharp 
 public class Artist : Base
     {
+        [Timestamp]
         public byte[] RowVersion { get; set; }
     }
 ~~~
