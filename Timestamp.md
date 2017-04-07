@@ -7,7 +7,6 @@ Dodanie właściwości do encji za pomocą atrybutu
 ~~~ csharp 
 public class Artist : Base
     {
-        [Timestamp]
         public byte[] RowVersion { get; set; }
     }
 ~~~
@@ -21,7 +20,8 @@ class ArtistConfiguration : EntityTypeConfiguration<Artist>
        public ArtistConfiguration()
        {
            Property(p => p.RowVersion)
-               .IsConcurrencyToken();
+              .IsConcurrencyToken()
+              .IsRowVersion();
        }
    }
 ~~~
