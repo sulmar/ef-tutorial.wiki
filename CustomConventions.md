@@ -1,6 +1,36 @@
 ## Tworzenie własnych konwencji
 
-Przykład konwencji, która sprawdza nazwę właściwości
+
+
+### Zmiana typu domyślnego na przykładzie datetime2
+
+Zamiast stosowania w każdym przypadku konfiguracji w stylu:
+
+``` csharp
+modelBuilder.Properties<DateTime>()
+                .Configure(c => c.HasColumnType("datetime2"));
+```
+
+Można utworzyć konwencję, która dla wszystkich pól z typem datetime w modelu będzie stosować datetime2 w bazie danych.
+
+``` csharp
+public class DateTime2Convention : Convention
+    {
+        public DateTime2Convention()
+        {
+            this.Properties<DateTime>()
+                .Configure(c => c.HasColumnType("datetime2"));        
+        }
+    }
+```
+
+Następnie dodajemy utworzoną konwencję do kolekcji:
+
+``` csharp
+ modelBuilder.Conventions.Add(new DateTime2Convention());
+```
+
+### Przykład konwencji, która sprawdza nazwę właściwości
 
 ``` csharp
 public class KeyConvention : Convention
@@ -14,18 +44,6 @@ public class KeyConvention : Convention
     }
 
 ``` 
-
-Przykład zmiany typu
-``` csharp
-public class DateTime2Convention : Convention
-    {
-        public DateTime2Convention()
-        {
-            this.Properties<DateTime>()
-                .Configure(c => c.HasColumnType("datetime2"));        
-        }
-    }
-```
 
 ## Implementacja IStoreModelConvention
 
