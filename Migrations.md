@@ -3,7 +3,7 @@
 
 ### Instalacja 
 ```
-PM> Install-Package Microsoft.EntityFrameworkCore.Tools.DotNet
+PM> Install-Package Microsoft.EntityFrameworkCore.Tools
 ```
 
 ### Dodanie migracji
