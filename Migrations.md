@@ -1,13 +1,19 @@
 ## Aktualizacja bazy danych (migracje)
 
-### Włączenie migracji 
+
+### Instalacja 
 ```
-PM> Enable-Migrations
+PM> Install-Package Microsoft.EntityFrameworkCore.Tools.DotNet
 ```
 
-### Utworzenie migracji
+### Dodanie migracji
 ```
-PM> Add-Migration AddUrlToAlbum
+PM> Add-Migration InitialMigration
+```
+
+### Usunięcie ostatniej migracji
+```
+PM> remove-migration
 ```
 
 
@@ -17,6 +23,8 @@ Aktualizacja bazy danych do najnowszej migracji
 ```
 Update-Database
 ```
+
+
 
 Wygenerowanie skryptu aktualizacji bazy danych
 ```
