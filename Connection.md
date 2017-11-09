@@ -3,7 +3,7 @@
 
 ## Kontekst
 
-``` csharp
+~~~ csharp
 public class MusicStoreContext : DbContext
    {
        public DbSet<Artist> Artists { get; set; }
@@ -26,13 +26,14 @@ Entity Framework znajduje połączenie w oparciu o plik konfiguracyjny app.confi
 Wpis powinien znajdować się w kolekcji connectionstrings.
 
 Przykładowy connection string do bazy danych LocalDb
-```
+
+~~~
 <connectionStrings>
-    <add name="MyConnection" 
-         connectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=HelpDeskDb;Integrated Security=True;Connect Timeout=30;Encrypt=False;TrustServerCertificate=True;ApplicationIntent=ReadWrite;MultiSubnetFailover=False"
-     providerName="System.Data.SqlClient" />    
+    <add name="MyConnection"
+         connectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=HelpDeskDb;Integrated Security=True;Connect Timeout=30;Encrypt=False;TrustServerCertificate=True;ApplicationIntent=ReadWrite;MultiSubnetFailover=False"`
+     providerName="System.Data.SqlClient" />   
   </connectionStrings>
-```
+~~~
 
 
 ## Zasada wyszukiwania połączenia do bazy danych
